@@ -1,0 +1,17 @@
+{
+  "name": "backlinkflow-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "BacklinkFlow dashboard — multi-site backlink submission control panel (link.rankmacy.com)",
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning index.js",
+    "test": "node --no-warnings=ExperimentalWarning test/run.js"
+  },
+  "engines": { "node": ">=22.5" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "imapflow": "^1.0.172",
+    "mailparser": "^3.7.2"
+  }
+}

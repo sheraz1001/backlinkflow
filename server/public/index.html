@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rankmacy Links</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230F6E5C'/><path d='M9 19l5-5m-2-3l3-3a4 4 0 016 6l-3 3m-5 2l-3 3a4 4 0 01-6-6l3-3' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' transform='translate(3 3) scale(.8)'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form class="login-card" id="loginForm">
+    <div class="brand brand-dark"><span class="logo"></span><span>Rankmacy <b>Links</b></span></div>
+    <h1>Sign in</h1>
+    <p class="muted">Backlink control panel for your sites.</p>
+    <label>Password<input type="password" name="password" autocomplete="current-password" required autofocus></label>
+    <p class="form-error" id="loginError"></p>
+    <button class="btn primary wide" type="submit">Sign in</button>
+  </form>
+</div>
+
+<div id="shell" class="shell" hidden>
+  <aside class="side">
+    <div class="brand"><span class="logo"></span><span>Rankmacy <b>Links</b></span></div>
+    <nav id="nav">
+      <a href="#/" data-r="overview"><i data-ic="grid"></i>Overview</a>
+      <a href="#/sites" data-r="sites"><i data-ic="globe"></i>Sites</a>
+      <a href="#/human" data-r="human"><i data-ic="hand"></i>Your queue<span class="pill" id="humanBadge"></span></a>
+      <a href="#/submissions" data-r="submissions"><i data-ic="send"></i>Submissions</a>
+      <a href="#/directories" data-r="directories"><i data-ic="book"></i>Directories</a>
+      <a href="#/activity" data-r="activity"><i data-ic="pulse"></i>Activity</a>
+      <a href="#/settings" data-r="settings"><i data-ic="cog"></i>Settings</a>
+    </nav>
+    <div class="side-foot">
+      <div class="worker" id="workerChip"></div>
+      <button class="link-btn" id="logout">Sign out</button>
+    </div>
+  </aside>
+  <main id="main" tabindex="-1"></main>
+</div>
+
+<div id="drawer" class="drawer" hidden><div class="drawer-scrim" data-close></div><section class="drawer-panel" role="dialog" aria-modal="true"></section></div>
+<div id="modal" class="modal" hidden><div class="drawer-scrim" data-close></div><section class="modal-panel" role="dialog" aria-modal="true"></section></div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

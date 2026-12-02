@@ -3,3 +3,4 @@ dist/
 .linkflow/
 *.log
 .env.local
+server/data-runtime/
